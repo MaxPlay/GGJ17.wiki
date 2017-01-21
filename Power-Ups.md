@@ -1,7 +1,7 @@
 Vorschlag: Power Ups sind bis zu N Stück sammelbar. (über Taste 1-2-3 etc. oder Reihenfolge?)
 
-## Freeze (kurzzeitig bleiben alle Gegner stehen)
-*Pro: alle Gegner bleiben für 0,N Sekunden stehen.
+## Freeze
+*Pro: alle Gegner bleiben für 0,N Sekunden stehen und greifen nicht an.
 
 ## Waveskip
 *Pro: Springe N Sekunden auf der Sinuskurve vor.
