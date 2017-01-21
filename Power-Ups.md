@@ -1,10 +1,20 @@
 Vorschlag: Power Ups sind bis zu N Stück sammelbar. (über Taste 1-2-3 etc. oder Reihenfolge?)
 
-* Freeze (kurzzeitig bleiben alle Gegner stehen)
-* Waveskip (5Sekunden Sprung in der Sinuskurve)
-* Raydestruct (Alle in einer gezielten Geraden befindlichen Gegner werden zerstört)
-* Push (Druckwelle befördert alle gegner nach hinten)
-* Invincibility (kurzzeitige Unbesiegbarkeit)
-* Double Damage ( verdoppelt sowohl verteilten als auch erhaltenen Schaden)
-* RageBurst ( kurzzeitig bleiben Cool-Down-Phasen der Angriffe aus)
-* Dash (Vorschlag)
+## Freeze (kurzzeitig bleiben alle Gegner stehen)
+*Pro: alle Gegner bleiben für 0,N Sekunden stehen.
+
+## Waveskip
+*Pro: Springe N Sekunden auf der Sinuskurve vor.
+*Con: erhalte in der nächsten Chibby-Phase zwischen N bis N*1,5 Sekunden.
+## Raydestruct
+*Pro: Alle Gegner auf einer Linie wedern vernichtet.
+*Con: Gegner werden in der nächsten Monster-Phase wiederbelebt.
+## Push
+*Pro: Alle Gegner werden von dir weggeschubst.
+## Invincibility
+*Pro: Für N Sekunden unbesiegbar.
+*Con: Alle Gegner in der schwachen Phase halten 1,5 mal mehr aus als in ihrer starken Phase.
+## Double Damage
+*ProCon: Alle erhalten doppelten Schaden. Buff hält N bis N * vergangene Zeit in der Aktuellen Phase.
+## RageBurst
+*Pro: Cooldowns von allen Fähigkeiten werden um 80% reduziert.
