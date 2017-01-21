@@ -3,8 +3,6 @@
 
 Der Hauptcharakter [Sine](https://github.com/MaxPlay/GGJ17/wiki/Sine---Main-Character)
 
-***
-
 Die Fähigkeiten von Sine:
 * [Dash](https://github.com/MaxPlay/GGJ17/wiki/Dash)
 * [Schlag auf den Boden](https://github.com/MaxPlay/GGJ17/wiki/Schlag-auf-den-Boden)
