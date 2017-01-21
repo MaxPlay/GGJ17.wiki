@@ -22,6 +22,6 @@ Die Kernmechanik von Sine ist seine zweischneidigkeit. Je nach Stand seiner Sinu
 > * Nahkampf Attacken - Minus Damage
 
 **Sines Fähigkeiten:**
-> Dash
-> Schubwelle
-> Schlag auf Boden
+> * Dash
+> * Schubwelle
+> * Schlag auf Boden
