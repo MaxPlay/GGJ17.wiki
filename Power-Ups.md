@@ -10,6 +10,7 @@ Pro: Alle Gegner auf einer Linie wedern vernichtet.
 Con: Gegner werden in der nächsten Monster-Phase wiederbelebt.
 ## Push
 Pro: Alle Gegner werden von dir weggeschubst.
+Con: Gegner werden zu dir hergeschubst wenn sie dabei mit dem Level kollidieren.
 ## Invincibility
 Pro: Für N Sekunden unbesiegbar.
 Con: Alle Gegner in der schwachen Phase halten 1,5 mal mehr aus als in ihrer starken Phase.
