@@ -1,0 +1,1 @@
+Coses sind die böse Rasse, die die Rasse von Sine versklavt haben.
