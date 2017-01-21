@@ -18,4 +18,3 @@ Die Kernmechanik von Sine ist seine zweischneidigkeit. Je nach Stand seiner Sinu
 > * Schneller
 > * Verwundbar
 > * Nahkampf Attacken - Minus Damage
-> * 
