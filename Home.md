@@ -1,11 +1,11 @@
 ## **Willlkomen auf dem Wiki von "wAAAve"**
 
 
-Der Hauptcharakter Sine
+Der Hauptcharakter [Sine](https://github.com/MaxPlay/GGJ17/wiki/Sine---Main-Character)
 
 ***
 
-Die Sine
+Die [Coses](https://github.com/MaxPlay/GGJ17/wiki/Coses)
 
 ***
 
