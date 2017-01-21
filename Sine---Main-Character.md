@@ -19,6 +19,6 @@ Dazu hat er eine ganze Palette von Fähigkeiten, die er nutzen kann um seine Fei
 > * Nahkampf Attacken - Minus Damage
 
 Sines Fähigkeiten:
-> * Dash
-> * Schubwelle
-> * Schlag auf Boden
+> * [Dash](https://github.com/MaxPlay/GGJ17/wiki/Dash)
+> * [Schlag auf Boden](https://github.com/MaxPlay/GGJ17/wiki/Schlag-auf-den-Boden)
+> * [Schubwelle](https://github.com/MaxPlay/GGJ17/wiki/Schubwelle)
