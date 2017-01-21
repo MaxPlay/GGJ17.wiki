@@ -2,6 +2,6 @@ Die Schubwelle-Fähigkeit ist die Alternative zu dem Schlag auf den Boden und st
 
 **Zurückstoßdistanz:**
 
-**Radius-of-effect:**
+**Area-of-effect:**
 
 **Cooldown:** Einmalig je Monster-Stance & deaktivert die Schlag auf den Boden-Fähigkeit
