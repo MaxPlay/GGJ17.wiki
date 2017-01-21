@@ -1,0 +1,10 @@
+# **Sine**
+
+Der Maincharakter des Spiels ist Teil einer versklavten Rasse. 
+Die bösen Mech-Seelen der Coses, die seine Rasse versklavt haben, haben eine grausame Machinerie der Zerstörung geschaffen. Nur damit können die Coses überleben, auch wenn damit eine ganze Rasse versklavt und unterdrückt wird.
+
+## **Gameplay:**
+
+Die Kernmechanik von Sine ist seine zweischneidigkeit. Je nach Stand seiner Sinus-Kurve, die seinen Biorythmus darstellt, verwandelt er sich in eine monströße Kampfmachine oder einen hilflosen Knirps.
+> Monster
+> > Unverwundbar
