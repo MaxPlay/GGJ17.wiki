@@ -9,6 +9,6 @@ Die [Coses](https://github.com/MaxPlay/GGJ17/wiki/Coses)
 
 ***
 
-Die Welt
+Die [Welt](https://github.com/MaxPlay/GGJ17/wiki/Die-Welt)
 
 ***
