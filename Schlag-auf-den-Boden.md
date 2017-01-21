@@ -3,6 +3,6 @@ Allerdings kann sie nur EINMALIG in dem Monster-Stance eingesetzt werden. Wird a
 
 **Zurückstoßdistanz:**
 
-**Radius-of-effect:**
+**Area-of-effect:**
 
 **Cooldown:** Einmalig je Monster-Stance & deaktivert die [Schubwelle](https://github.com/MaxPlay/GGJ17/wiki/Schubwelle)-Fähigkeit
