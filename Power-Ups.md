@@ -1,3 +1,5 @@
+Vorschlag: Power Ups sind bis zu N Stück sammelbar. (über Taste 1-2-3 etc. oder Reihenfolge?)
+
 * Freeze (kurzzeitig bleiben alle Gegner stehen)
 * Waveskip (5Sekunden Sprung in der Sinuskurve)
 * Raydestruct (Alle in einer gezielten Geraden befindlichen Gegner werden zerstört)
@@ -5,3 +7,4 @@
 * Invincibility (kurzzeitige Unbesiegbarkeit)
 * Double Damage ( verdoppelt sowohl verteilten als auch erhaltenen Schaden)
 * RageBurst ( kurzzeitig bleiben Cool-Down-Phasen der Angriffe aus)
+* Dash (Vorschlag)
