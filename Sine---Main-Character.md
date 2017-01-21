@@ -7,6 +7,8 @@ Die bösen Mech-Seelen der [Coses](https://github.com/MaxPlay/GGJ17/wiki/Coses),
 
 Die Kernmechanik von Sine ist seine zweischneidigkeit. Je nach Stand seiner Sinus-Kurve, die seinen Biorythmus darstellt, verwandelt er sich in eine monströße Kampfmachine oder einen kleinen Chibi.
 
+**Sine in seinen Stati:**
+
 ![Sine als Monster](https://lh5.googleusercontent.com/crGvVnu89d9vALjIzqqx7ro0alzQibmL0SbtmDSMEKIxXmwknetGwq6E6-pYRAMg7JyzgWNmjJoflFk=w1922-h968)
 > **Monster**
 > * Langsamer
@@ -18,3 +20,8 @@ Die Kernmechanik von Sine ist seine zweischneidigkeit. Je nach Stand seiner Sinu
 > * Schneller
 > * Verwundbar
 > * Nahkampf Attacken - Minus Damage
+
+**Sines Fähigkeiten:**
+> Dash
+> Schubwelle
+> Schlag auf Boden
