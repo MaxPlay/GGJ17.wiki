@@ -1,1 +1,1 @@
-agtkfeejikmsö
+Das Ziel des Spiels ist sich mit Sine einen Weg aus dem Labor zu kämpfen. Hierbei gilt es die Balance aus Kampf und Flucht zu finden, wobei sich verschiedene Gegner und ein Boss als Herausforderung stellen.
