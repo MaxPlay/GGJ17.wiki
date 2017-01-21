@@ -18,3 +18,12 @@ Die [Welt](https://github.com/MaxPlay/GGJ17/wiki/Die-Welt)
 
 ***
 
+[Gameplay](https://github.com/MaxPlay/GGJ17/wiki/Gameplay)
+
+***
+
+[Power-Ups](https://github.com/MaxPlay/GGJ17/wiki/Power-Ups)
+
+***
+
+[Ziel des Spiels](https://github.com/MaxPlay/GGJ17/wiki/Ziel-des-Spiels)
