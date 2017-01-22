@@ -18,3 +18,7 @@ Con: Alle Gegner in der schwachen Phase halten 1,5 mal mehr aus als in ihrer sta
 ProCon: Alle erhalten doppelten Schaden. Buff hält N bis N * vergangene Zeit in der Aktuellen Phase.
 ## RageBurst
 Pro: Cooldowns von allen Fähigkeiten werden um 80% reduziert.
+
+##(*_*) Silence before Storm
+Con: Chibby-Phase hält N Sekunden länger an.
+Pro: Monster-Phase ist stärker und etwas schneller
